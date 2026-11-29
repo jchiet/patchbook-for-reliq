@@ -1,11 +1,11 @@
 {
   "id": "birdkids-thebateleur-voltage-controlled-oscillator-mki",
-  "name": "TheBateleur - Voltage Controlled Oscillator MKI",
+  "name": "The Bateleur - Voltage Controlled Oscillator MKI",
   "maker": "birdkids",
   "hp": 22,
   "modulargrid": {
     "url": "https://modulargrid.net/e/birdkids-thebateleur-voltage-controlled-oscillator-mki",
-    "listedAs": "birdkids TheBateleur - Voltage Controlled Oscillator MKI"
+    "listedAs": "birdkids The Bateleur - Voltage Controlled Oscillator MKI"
   },
   "inputs": [
     "1V/OCT",
