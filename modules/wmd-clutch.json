@@ -1,11 +1,11 @@
 {
   "id": "wmd-clutch",
-  "name": "CLUTCH",
+  "name": "Clutch",
   "maker": "WMD",
   "hp": 8,
   "modulargrid": {
     "url": "https://modulargrid.net/e/wmd-clutch-",
-    "listedAs": "WMD CLUTCH"
+    "listedAs": "WMD Clutch"
   },
   "inputs": [
     "PITCH A",
