@@ -4,8 +4,8 @@
   "maker": "WMD",
   "hp": 8,
   "modulargrid": {
-    "url": "https://modulargrid.net/e/wmd-fracture-black",
-    "listedAs": "WMD Fracture (Black)"
+    "url": "https://modulargrid.net/e/wmd-fracture",
+    "listedAs": "WMD Fracture"
   },
   "inputs": [
     "SPREAD",
