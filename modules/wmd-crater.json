@@ -1,11 +1,11 @@
 {
   "id": "wmd-crater",
-  "name": "CRATER",
+  "name": "Crater",
   "maker": "WMD",
   "hp": 8,
   "modulargrid": {
     "url": "https://modulargrid.net/e/wmd-crater",
-    "listedAs": "WMD CRATER"
+    "listedAs": "WMD Crater"
   },
   "inputs": [
     "1V/OCT",
